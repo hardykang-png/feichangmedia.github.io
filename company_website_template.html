@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FEICHANG MEDIA | 深圳市非常文化传播有限公司</title>
+<meta name="description" content="TikTok电商运营、跨境品牌出海、饰品与美妆产品营销公司。">
+
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/847/847969.png">
+
+<style>
+:root{
+--primary:#7c3aed;
+--dark:#0b1120;
+--bg:#f8fafc;
+}
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial;
+background:var(--bg);
+color:#111;
+line-height:1.6
+}
+
+header{
+background:rgba(0,0,0,0.75);
+backdrop-filter:blur(6px);
+position:sticky;
+top:0;
+z-index:1000
+}
+
+.navbar{
+max-width:1200px;
+margin:auto;
+padding:15px 20px;
+display:flex;
+justify-content:space-between;
+align-items:center
+}
+
+.logo{
+display:flex;
+align-items:center;
+font-size:20px;
+font-weight:700;
+color:white
+}
+
+.logo svg{
+margin-right:10px
+}
+
+nav a{
+color:white;
+margin-left:18px;
+text-decoration:none;
+font-size:14px
+}
+
+.hero{
+height:92vh;
+background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1556740738-b6a63e27c4df');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px
+}
+
+.hero h1{font-size:52px;margin-bottom:20px}
+.hero p{font-size:20px;margin-bottom:30px}
+
+.btn{
+background:var(--primary);
+color:white;
+padding:14px 34px;
+border-radius:40px;
+text-decoration:none;
+font-weight:600
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:90px 20px
+}
+
+.section-title{text-align:center;margin-bottom:60px}
+.section-title h2{font-size:36px}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:14px;
+box-shadow:0 15px 40px rgba(0,0,0,0.08);
+transition:.3s
+}
+
+.card:hover{transform:translateY(-10px)}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+text-align:center
+}
+
+.stat{
+background:white;
+padding:40px;
+border-radius:14px;
+box-shadow:0 10px 30px rgba(0,0,0,0.07)
+}
+
+.stat h3{font-size:40px;color:var(--primary)}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:22px
+}
+
+.product{
+background:white;
+padding:15px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.06);
+text-align:center
+}
+
+.product img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:10px
+}
+
+.case{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.06)
+}
+
+.video-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px
+}
+
+.video-card{
+background:white;
+padding:10px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.06)
+}
+
+.video-card img{
+width:100%;
+border-radius:10px
+}
+
+.logos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+gap:30px;
+text-align:center
+}
+
+.logos img{width:90px;opacity:.8}
+
+.contact{max-width:600px;margin:auto;font-size:18px}
+
+.cta{
+background:var(--primary);
+color:white;
+text-align:center;
+padding:90px 20px
+}
+
+footer{
+background:var(--dark);
+color:white;
+text-align:center;
+padding:40px 20px
+}
+
+footer p{margin:6px 0;font-size:14px}
+
+@media(max-width:700px){
+.hero h1{font-size:34px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="navbar">
+<div class="logo">
+
+<svg width="36" height="36" viewBox="0 0 100 100" fill="#7c3aed">
+<circle cx="50" cy="50" r="45" fill="#7c3aed"/>
+<text x="50" y="60" font-size="42" text-anchor="middle" fill="white" font-family="Arial">F</text>
+</svg>
+
+FEICHANG MEDIA
+
+</div>
+
+<nav>
+<a href="#about">关于</a>
+<a href="#services">服务</a>
+<a href="#products">产品</a>
+<a href="#cases">案例</a>
+<a href="#videos">视频案例</a>
+<a href="#contact">联系</a>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div>
+<h1>全球TikTok电商增长伙伴</h1>
+<p>饰品 · 美妆 · 跨境电商 · 品牌出海</p>
+<a class="btn" href="#contact">商务合作</a>
+</div>
+</section>
+
+<section class="container" id="about">
+<div class="section-title">
+<h2>关于我们</h2>
+<p>深圳市非常文化传播有限公司是一家专注TikTok电商运营与跨境品牌增长的数字营销公司。</p>
+</div>
+</section>
+
+<section class="container">
+<div class="stats">
+<div class="stat"><h3>100+</h3><p>TikTok账号运营</p></div>
+<div class="stat"><h3>50M+</h3><p>短视频曝光</p></div>
+<div class="stat"><h3>30+</h3><p>品牌合作</p></div>
+</div>
+</section>
+
+<section class="container" id="services">
+<div class="section-title"><h2>核心服务</h2></div>
+<div class="grid">
+<div class="card"><h3>TikTok账号运营</h3><p>短视频矩阵与流量增长。</p></div>
+<div class="card"><h3>TikTok Shop运营</h3><p>商品选品与达人合作。</p></div>
+<div class="card"><h3>短视频制作</h3><p>产品种草视频与广告内容。</p></div>
+<div class="card"><h3>品牌出海</h3><p>帮助品牌进入海外市场。</p></div>
+</div>
+</section>
+
+<section class="container" id="products">
+<div class="section-title"><h2>热门产品展示</h2></div>
+<div class="products">
+<div class="product"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638"><h4>时尚饰品</h4></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9"><h4>美妆产品</h4></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348"><h4>护肤系列</h4></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad"><h4>潮流耳饰</h4></div>
+</div>
+</section>
+
+<section class="container" id="cases">
+<div class="section-title"><h2>成功案例</h2></div>
+<div class="grid">
+<div class="case"><h3>饰品TikTok增长</h3><p>3个月增长10万粉丝。</p></div>
+<div class="case"><h3>美妆品牌出海</h3><p>打造爆款短视频。</p></div>
+<div class="case"><h3>电商爆款打造</h3><p>内容驱动销售。</p></div>
+</div>
+</section>
+
+<section class="container" id="videos">
+<div class="section-title"><h2>TikTok视频案例</h2></div>
+
+<div class="video-grid">
+
+<div class="video-card">
+<img src="https://images.unsplash.com/photo-1516259762381-22954d7d3ad2">
+</div>
+
+<div class="video-card">
+<img src="https://images.unsplash.com/photo-1520975916090-3105956dac38">
+</div>
+
+<div class="video-card">
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e">
+</div>
+
+</div>
+</section>
+
+<section class="container">
+<div class="section-title"><h2>合作平台</h2></div>
+<div class="logos">
+<img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png">
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968812.png">
+<img src="https://cdn-icons-png.flaticon.com/512/732/732084.png">
+<img src="https://cdn-icons-png.flaticon.com/512/888/888879.png">
+</div>
+</section>
+
+<section class="cta">
+<h2>让品牌在全球市场快速增长</h2>
+<p>与 FEICHANG MEDIA 合作</p>
+</section>
+
+<section class="container" id="contact">
+<div class="section-title"><h2>联系我们</h2></div>
+<div class="contact">
+<p><b>公司：</b>深圳市非常文化传播有限公司</p>
+<p><b>电话：</b>13316671561</p>
+<p><b>微信：</b>feichangmedia.github.io</p>
+<p><b>邮箱：</b>toberight@163.com</p>
+<p><b>官网：</b>https://feichangmedia.github.io</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 深圳市非常文化传播有限公司</p>
+<p>TikTok运营 · 跨境电商 · 品牌出海</p>
+</footer>
+
+</body>
+</html>
